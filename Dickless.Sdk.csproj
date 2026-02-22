@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Dickless.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Aetherio LLC</Authors>
+    <Description>Official .NET SDK for the dickless.io API platform</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/aetherio-llc/dickless-dotnet</RepositoryUrl>
+    <PackageTags>api;ai;moderation;sdk;dickless</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="9.0.0" />
+  </ItemGroup>
+</Project>
